@@ -1,0 +1,27 @@
+/
+  Link: </assets/app.css>; rel=preload; as=style
+  Link: </assets/app.js>; rel=preload; as=script
+/index.html
+  Link: </assets/app.css>; rel=preload; as=style
+  Link: </assets/app.js>; rel=preload; as=script
+/sw.js
+  Cache-Control: no-cache
+/assets/*
+  Cache-Control: no-cache
+/icons/*
+  Cache-Control: public, max-age=604800
+/manifest.webmanifest
+  Content-Type: application/manifest+json
+  Cache-Control: no-cache
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://drive.google.com https://drive.usercontent.google.com https://*.googleusercontent.com https://i.ytimg.com https://*.ytimg.com; media-src 'self' blob: https:; frame-src https://drive.google.com https://www.youtube.com https://www.youtube-nocookie.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://www.googleapis.com https://www.youtube.com https://drive.google.com https://drive.usercontent.google.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests
+  Permissions-Policy: camera=(), geolocation=(), payment=(), usb=(), serial=(), bluetooth=(), magnetometer=(), accelerometer=(), gyroscope=(), midi=(), hid=(), display-capture=(), clipboard-read=(), interest-cohort=(), microphone=(self)
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+  X-Permitted-Cross-Domain-Policies: none
+  X-DNS-Prefetch-Control: off
+  Origin-Agent-Cluster: ?1
