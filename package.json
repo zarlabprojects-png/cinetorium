@@ -1,0 +1,13 @@
+{
+  "name": "cinetorium",
+  "private": true,
+  "scripts": {
+    "build": "node tools/build.js",
+    "check": "node tools/check.js",
+    "test": "node tools/check.js",
+    "release": "node tools/build.js && node tools/bump-sw.js && npm test"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.0"
+  }
+}
